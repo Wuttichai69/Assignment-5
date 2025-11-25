@@ -1,0 +1,86 @@
+.body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+header {
+    background: #25013d;
+    color: rgb(244, 233, 247);
+    padding: 3rem;
+    text-align: center;
+}
+.hero {
+    text-align: center;
+    padding: 1.5rem;
+    background: #551b70;
+    color: #dcd0d0;
+    text-align: center;
+}
+.cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+    padding: 0.5rem;
+}
+.card1{
+    display: block;
+    background: #e0b3ff;
+    padding: 1rem;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: bold;
+    color: #330033;
+    cursor: pointer;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+    width: 50%;
+}
+.card2{
+    display: block;
+    background: #e0b3ff;
+    padding: 1rem;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: bold;
+    color: #330033;
+    cursor: pointer;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+    width: 50%;
+}
+.card3{
+    display: block;
+    background: #e0b3ff;
+    padding: 1rem;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: bold;
+    color: #330033;
+    cursor: pointer;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+    width: 50%;
+}
+footer {
+    background: #330033;
+    color: #ffccff;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 1rem;
+
+}
+
+/* Tablet >600px */
+
+@media (min-width: 600px){
+    .hero {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+/* Desktop >1024px*/
+@media (min-width: 1024px){
+    .hero {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .hero{
+        padding: 2rem;
+        font-size: 1.2rem;
+    }
+}
